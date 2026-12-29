@@ -1,6 +1,7 @@
 # Ambassadors Resources Ltd.
 
 - `website/`: React website (Vite)
+- `mobile/`: Android app (Kotlin, Jetpack Compose)
 
 ## Run the website
 
@@ -23,3 +24,12 @@ server or database, so nothing is stored by the website.
 | Root directory | `website` |
 | Build command | `npm run build` |
 | Output directory | `dist` |
+
+## Android app
+
+Open the `mobile` folder in Android Studio and press Run. The words, company
+email and list of work areas are in `Content.kt`.
+
+- Test: `gradlew testDebugUnitTest`
+- Test build for a phone: `gradlew assembleDebug`
+- Google Play build: in Android Studio, Build > Generate Signed App Bundle

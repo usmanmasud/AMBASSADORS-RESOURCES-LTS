@@ -103,6 +103,7 @@ export default function App() {
 
       <footer>
         <p>© {new Date().getFullYear()} {company.name}</p>
+        <a href="/privacy.html">Privacy policy</a>
         <a href="#top">Back to top</a>
       </footer>
     </>

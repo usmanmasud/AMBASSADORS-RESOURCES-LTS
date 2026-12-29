@@ -1,0 +1,6 @@
+<resources>
+    <color name="indigo">#23286B</color>
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
